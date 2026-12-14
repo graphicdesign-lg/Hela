@@ -1,0 +1,17 @@
+HELA | SEND OFF
+
+1. Extract the whole ZIP to a folder you can keep.
+2. Double-click Start Hela.cmd to open Hela in its own Microsoft Edge window.
+   You can also open Hela.html directly in Microsoft Edge or Google Chrome.
+3. Keep the extracted path and browser profile consistent for everyday use.
+
+Included
+- Hela.html. The app, with its logo and PDF splitting built in.
+- Hela.ico. The optional Windows shortcut or taskbar artwork.
+- Start Hela.cmd. A launcher that finds Hela.html relative to itself.
+
+Records and scans are stored in the browser profile that uses Hela. This
+distribution opens with an empty collection on a new computer. To transfer
+records, export a .hela file from Backups in the original Hela installation
+and restore it in the new one. A full backup includes Gavin Private records.
+No Hela workbook is required. The app exports a CSV for Excel when needed.
